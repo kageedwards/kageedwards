@@ -1,8 +1,8 @@
-## Hey, I'm Kage!
+![](./github-banner.png)
 
-Full stack software developer in Seattle, currently studying at Ada Developers Academy. I've been building software off-and-on since 2006 — starting with VB.NET, then PHP and the LAMP / LEMP stacks, before growing into Laravel and modern JavaScript frameworks. More recently I've been exploring Rust systems programming and mesh network communications. I've also been studying Python and Flask.
+I'm currently jumpstarting a life already dedicated to software with fresh, modern, collaborative full-stack engineering experience.
 
-I like connecting systems and people. Most of what I enjoy building serves a community or solves a communication problem. I like doing things idiomatically with clean architecture, and not reaching for duct tape when the problem deserves a real fix.
+Software engineer in Seattle, currently studying full-stack development at Ada Developers Academy. I've been building software off-and-on since 2006 — starting with VB.NET at 10 years old. I built many projects mostly in Laravel and the LEMP stack earlier in my journey. Recently, I've jumped back into my passion.  I've been exploring Rust systems programming and LoRa mesh communications.
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kageedwards&theme=transparent&animation=stagger&title_color=cba6f7&text_color=cdd6f3&bg_color=1e1e2e&border_color=a6adc8&icon_color=cba6f7&chart_color=f5c2e7)
 ![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kageedwards&theme=transparent&animation=stagger&utcOffset=-7&title_color=cba6f7&text_color=cdd6f3&bg_color=1e1e2e&border_color=a6adc8&icon_color=cba6f7&chart_color=f5c2e7)
@@ -10,14 +10,14 @@ I like connecting systems and people. Most of what I enjoy building serves a com
 
 ### Some of what I've worked with
 
-**Backend:** Laravel · Rust (Axum) · Python · Node.js · TypeScript  
-**Frontend:** SvelteKit · Electron · Tailwind CSS · N\[e|u]xt.js  
-**Data:** MySQL · Postgres · PostGIS · Redis · Shapefiles / QGIS  
+**Backend:** Python · Node.js · TypeScript · Laravel · Rust (Axum)  
+**Frontend:** React · Bootstrap · Tailwind CSS · N\[e|u]xt.js  
+**Data:** MySQL / MariaDB · Postgres · PostGIS · Redis · Shapefiles / QGIS  
 **Infrastructure:** Linux (Debian, Arch) · Nginx · Docker Compose · DNS · Dovecot / Postfix · GitHub Actions  
-**Tools:** VSCodium · Kiro · PlatformIO · Rust toolchains · GNU build tools  
-**Exploring:** Mesh networking (Reticulum) · Cryptographic protocols · Audio systems  
+**Tools:** VSCode · Kiro · PlatformIO · Rust toolchains · GNU build tools  
+**Exploring:** Mesh networking (Reticulum / Meshcore) · Cryptographic protocols  
 
-#### On my radar 
+#### On my radar to learn
 
 AWS CodePipeline · CloudFormation · Kubernetes · Kafka  
 
